@@ -7,11 +7,11 @@ body {
     margin: 0;
     font-family: Arial, sans-serif;
     background: #f4f6fa;
-    color: #172033;
+    color: #301733;
 }
 
 header {
-    background: #101b32;
+    background: #b5d549;
     color: white;
     padding: 18px 25px;
 }
@@ -29,7 +29,7 @@ header h2 {
 }
 
 .sidebar h2 {
-    color: #f47721;
+    color: #cbd650;
 }
 
 .sidebar a {
@@ -41,14 +41,14 @@ header h2 {
 }
 
 .sidebar a:hover {
-    background: #22375a; /* Slightly lighter navy */
+    background: #22375a; 
     color: #ffffff;
-    border-left: 4px solid #f47721;
+    border-left: 4px solid #b4d342;
     border-radius: 5px;
 }
 
 .sidebar a.logout:hover {
-    background: #22375a; /* Slightly lighter navy */
+    background: #22375a;
     color: #ffffff;
     border-left: 4px solid red;
     border-radius: 5px;
@@ -85,7 +85,7 @@ header h2 {
 .number {
     font-size: 28px;
     font-weight: bold;
-    color: #247bdb;
+    color: #579ae2;
 }
 
 table {
@@ -116,7 +116,7 @@ input, select, textarea {
 }
 
 button {
-    background: #f47721;
+    background: #054f25;
     color: white;
     padding: 11px 20px;
     border: none;
@@ -125,7 +125,7 @@ button {
 }
 
 button:hover {
-    background: #d95e0b;
+    background: #0d3a0b;
 }
 
 .login-page {
@@ -145,7 +145,7 @@ button:hover {
 }
 
 .login-box h1 {
-    color: #f47721;
+    color: #ced13c;
     font-size: 25px;
 }
 
