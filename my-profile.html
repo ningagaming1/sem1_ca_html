@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - Titan's Fitness</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="user.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div>
+            <h2>TITAN'S FITNESS</h2>
+            <a href="user-dashboard.html">My Dashboard</a>
+            <a href="my-profile.html" style="background-color: #e6ee72; color: #172844;">My Profile</a>
+            <a href="my-schedule.html">My Schedule</a>
+            <a href="my-progress.html">My Progress</a>
+            <a href="my-membership.html">Membership</a>
+        </div>
+        <a href="login.html" class="logout">Logout</a>
+    </aside>
+
+    <main class="content">
+        <h1>My Profile</h1>
+        <p>Keep your details up to date so we can reach you.</p>
+
+        <div class="panel" style="margin-top:20px;">
+            <h3>Personal Details</h3>
+            <div class="form-grid">
+                <div>
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" value="Shailee Joshi">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" value="shailee@example.com">
+                    <label for="phone">Phone</label>
+                    <input type="text" id="phone" value="+91 98765 43210">
+                </div>
+                <div>
+                    <label for="dob">Date of birth</label>
+                    <input type="date" id="dob" value="2002-03-18">
+                    <label for="goal">Fitness goal</label>
+                    <select id="goal">
+                        <option>Build strength</option>
+                        <option>Lose weight</option>
+                        <option>Improve stamina</option>
+                        <option>Stay active</option>
+                    </select>
+                    <label for="emergency">Emergency contact</label>
+                    <input type="text" id="emergency" value="Rakesh Joshi, +91 98765 00000">
+                </div>
+            </div>
+            <button type="button">Save changes</button>
+        </div>
+
+        <div class="panel" style="margin-top:20px;">
+            <h3>Change Password</h3>
+            <div class="form-grid">
+                <div>
+                    <label for="current">Current password</label>
+                    <input type="password" id="current">
+                </div>
+                <div>
+                    <label for="new">New password</label>
+                    <input type="password" id="new">
+                </div>
+            </div>
+            <button type="button" class="secondary">Update password</button>
+        </div>
+        <footer>&copy; 2026 Titan's Fitness Center</footer>
+    </main>
+
+</body>
+</html>

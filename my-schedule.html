@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Schedule - Titan's Fitness</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="user.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div>
+            <h2>TITAN'S FITNESS</h2>
+            <a href="user-dashboard.html">My Dashboard</a>
+            <a href="my-profile.html">My Profile</a>
+            <a href="my-schedule.html" style="background-color: #e6ee72; color: #172844;">My Schedule</a>
+            <a href="my-progress.html">My Progress</a>
+            <a href="my-membership.html">Membership</a>
+        </div>
+        <a href="login.html" class="logout">Logout</a>
+    </aside>
+
+    <main class="content">
+        <h1>My Schedule</h1>
+        <p>Your weekly workout plan and booked sessions.</p>
+
+        <h2 class="section-header">Weekly Workout Plan</h2>
+        <table>
+            <thead><tr><th>Day</th><th>Focus</th><th>Exercises</th><th>Time</th></tr></thead>
+            <tbody>
+                <tr><td>Monday</td><td>Upper Body</td><td>Bench press, rows, shoulder press</td><td>6:30 AM</td></tr>
+                <tr><td>Tuesday</td><td>Cardio</td><td>Treadmill intervals, cycling</td><td>7:00 AM</td></tr>
+                <tr><td>Wednesday</td><td>Lower Body</td><td>Squats, lunges, deadlifts</td><td>6:30 AM</td></tr>
+                <tr><td>Thursday</td><td>Rest</td><td>Light stretching</td><td>-</td></tr>
+                <tr><td>Friday</td><td>Full Body</td><td>Circuit training</td><td>6:30 AM</td></tr>
+                <tr><td>Saturday</td><td>Yoga and Mobility</td><td>Group class</td><td>6:00 PM</td></tr>
+            </tbody>
+        </table>
+
+        <h2 class="section-header">Booked Sessions</h2>
+        <table>
+            <thead><tr><th>Date</th><th>Session</th><th>Trainer</th><th>Status</th><th>Action</th></tr></thead>
+            <tbody>
+                <tr><td>13 Nov, 6:30 AM</td><td>Strength Training</td><td>Coach Arjun</td><td><span class="badge badge-active">Confirmed</span></td><td><button type="button" class="danger">Cancel</button></td></tr>
+                <tr><td>15 Nov, 7:00 AM</td><td>Cardio and Core</td><td>Coach Neha</td><td><span class="badge badge-active">Confirmed</span></td><td><button type="button" class="danger">Cancel</button></td></tr>
+                <tr><td>17 Nov, 6:00 PM</td><td>Yoga and Mobility</td><td>Coach Simran</td><td><span class="badge badge-pending">Pending</span></td><td><button type="button" class="danger">Cancel</button></td></tr>
+            </tbody>
+        </table>
+
+        <div class="panel" style="margin-top:20px;">
+            <h3>Book a Session</h3>
+            <div class="form-grid">
+                <div>
+                    <label for="stype">Session type</label>
+                    <select id="stype"><option>Strength Training</option><option>Cardio and Core</option><option>Yoga and Mobility</option><option>Personal Training</option></select>
+                    <label for="sdate">Date</label>
+                    <input type="date" id="sdate">
+                </div>
+                <div>
+                    <label for="strainer">Trainer</label>
+                    <select id="strainer"><option>Coach Arjun</option><option>Coach Neha</option><option>Coach Simran</option></select>
+                    <label for="stime">Time</label>
+                    <input type="time" id="stime">
+                </div>
+            </div>
+            <button type="button">Book session</button>
+        </div>
+        <footer>&copy; 2026 Titan's Fitness Center</footer>
+    </main>
+
+</body>
+</html>

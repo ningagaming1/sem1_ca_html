@@ -1,49 +1,24 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Member Management - Titan's Fitness</title>
     <link rel="stylesheet" href="style.css">
-    <style>
-        /* Additional helper layouts for this page's elements */
-        .filter-bar {
-            display: flex;
-            gap: 15px;
-            margin-bottom: 25px;
-        }
-        .filter-bar input[type="search"] {
-            flex: 2;
-            margin: 0;
-        }
-        .filter-bar select {
-            flex: 1;
-            margin: 0;
-        }
-        .form-card {
-            background: white;
-            border: 1px solid #aabd31;
-            border-radius: 8px;
-            padding: 25px;
-            max-width: 600px;
-            margin-top: 15px;
-        }
-        .form-card button {
-            margin-top: 10px;
-        }
-    </style>
 </head>
+
 <body>
 
     <aside class="sidebar">
         <div>
             <h2>TITAN'S FITNESS</h2>
             <a href="dashboard.html">Dashboard</a>
-            <a href="members.html" style="background-color: #bbd850; border-radius: 5px;">Member Management</a>
+            <a href="members.html" class="active">Member Management</a>
             <a href="schedules.html">Schedules & Plans</a>
             <a href="progress.html">Progress & History</a>
         </div>
-        <a href="login.html" style="margin-top: auto;" class="logout">Logout</a>
+        <a href="login.html" class="logout">Logout</a>
     </aside>
 
     <main class="content">
@@ -84,4 +59,5 @@
     </main>
 
 </body>
+
 </html>

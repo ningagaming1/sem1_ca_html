@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Membership - Titan's Fitness</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="user.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div>
+            <h2>TITAN'S FITNESS</h2>
+            <a href="user-dashboard.html">My Dashboard</a>
+            <a href="my-profile.html">My Profile</a>
+            <a href="my-schedule.html">My Schedule</a>
+            <a href="my-progress.html">My Progress</a>
+            <a href="my-membership.html" style="background-color: #e6ee72; color: #172844;">Membership</a>
+        </div>
+        <a href="login.html" class="logout">Logout</a>
+    </aside>
+
+    <main class="content">
+        <h1>Membership</h1>
+        <p>Your plan, payments, and renewal.</p>
+
+        <div class="panel-row">
+            <div class="panel">
+                <h3>Current Plan</h3>
+                <div class="profile-line"><span>Plan</span><span>Annual</span></div>
+                <div class="profile-line"><span>Start date</span><span>14 Jun 2026</span></div>
+                <div class="profile-line"><span>Expires</span><span>13 Jun 2027</span></div>
+                <div class="profile-line"><span>Days left</span><span>212</span></div>
+                <div class="profile-line"><span>Status</span><span class="badge badge-active">Active</span></div>
+            </div>
+
+            <div class="panel">
+                <h3>Renew or Upgrade</h3>
+                <label for="plan">Choose a plan</label>
+                <select id="plan">
+                    <option>Monthly</option>
+                    <option>Quarterly</option>
+                    <option selected>Annual</option>
+                </select>
+                <p class="hint">Renewing early adds the new term to the end of your current plan.</p>
+                <button type="button">Renew membership</button>
+            </div>
+        </div>
+
+        <h2 class="section-header">Payment History</h2>
+        <table>
+            <thead><tr><th>Date</th><th>Description</th><th>Amount</th><th>Status</th></tr></thead>
+            <tbody>
+                <tr><td>14 Jun 2026</td><td>Annual membership</td><td>Rs. 12,000</td><td><span class="badge badge-active">Paid</span></td></tr>
+                <tr><td>14 Jun 2025</td><td>Annual membership</td><td>Rs. 11,000</td><td><span class="badge badge-active">Paid</span></td></tr>
+                <tr><td>14 Mar 2025</td><td>Quarterly membership</td><td>Rs. 3,500</td><td><span class="badge badge-expired">Expired</span></td></tr>
+            </tbody>
+        </table>
+        <footer>&copy; 2026 Titan's Fitness Center</footer>
+    </main>
+
+</body>
+</html>

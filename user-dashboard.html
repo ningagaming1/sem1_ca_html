@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dashboard - Titan's Fitness</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <aside class="sidebar">
+        <div>
+            <h2>TITAN'S FITNESS</h2>
+            <a href="user-dashboard.html" class="active">My Dashboard</a>
+            <a href="my-profile.html">My Profile</a>
+            <a href="my-schedule.html">My Schedule</a>
+            <a href="my-progress.html">My Progress</a>
+            <a href="my-membership.html">Membership</a>
+        </div>
+        <a href="login.html" class="logout">Logout</a>
+    </aside>
+
+    <main class="content">
+        <h1>Welcome back, Shailee</h1>
+        <p>Here is your training summary for this month.</p>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>Membership Days Left</h3>
+                <p class="number">212</p>
+            </div>
+
+            <div class="card">
+                <h3>Visits This Month</h3>
+                <p class="number">17</p>
+            </div>
+
+            <div class="card">
+                <h3>Workout Streak</h3>
+                <p class="number">5 days</p>
+            </div>
+
+            <div class="card">
+                <h3>Next Session</h3>
+                <p class="number">Tomorrow</p>
+            </div>
+        </div>
+
+        <div class="panel-row">
+            <div class="panel">
+                <h3>My Membership</h3>
+                <div class="profile-line"><span>Plan</span><span>Annual</span></div>
+                <div class="profile-line"><span>Start date</span><span>14 Jun 2026</span></div>
+                <div class="profile-line"><span>Expires</span><span>13 Jun 2027</span></div>
+                <div class="profile-line"><span>Status</span><span class="badge badge-active">Active</span></div>
+            </div>
+
+            <div class="panel">
+                <h3>My Progress</h3>
+
+                <div class="progress-label"><span>Workout plan completed</span><span>80%</span></div>
+                <div class="progress-track">
+                    <div class="progress-fill workout"></div>
+                </div>
+
+                <div class="progress-label"><span>Attendance goal</span><span>85%</span></div>
+                <div class="progress-track">
+                    <div class="progress-fill attendance"></div>
+                </div>
+
+                <div class="progress-label"><span>Fitness goal</span><span>70%</span></div>
+                <div class="progress-track">
+                    <div class="progress-fill fitness"></div>
+                </div>
+            </div>
+        </div>
+
+        <h2 class="section-header">Upcoming Sessions</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Session</th>
+                    <th>Trainer</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>13 Nov, 6:30 AM</td>
+                    <td>Strength Training</td>
+                    <td>Coach Arjun</td>
+                    <td><span class="badge badge-active">Confirmed</span></td>
+                </tr>
+                <tr>
+                    <td>15 Nov, 7:00 AM</td>
+                    <td>Cardio and Core</td>
+                    <td>Coach Neha</td>
+                    <td><span class="badge badge-active">Confirmed</span></td>
+                </tr>
+                <tr>
+                    <td>17 Nov, 6:00 PM</td>
+                    <td>Yoga and Mobility</td>
+                    <td>Coach Simran</td>
+                    <td><span class="badge badge-pending">Pending</span></td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h2 class="section-header">Recent Workouts</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Workout</th>
+                    <th>Duration</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>11 Nov</td>
+                    <td>Upper Body Strength</td>
+                    <td>55 min</td>
+                </tr>
+                <tr>
+                    <td>10 Nov</td>
+                    <td>HIIT Cardio</td>
+                    <td>40 min</td>
+                </tr>
+                <tr>
+                    <td>8 Nov</td>
+                    <td>Leg Day</td>
+                    <td>60 min</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <footer>
+            &copy; 2026 Titan's Fitness Center
+        </footer>
+    </main>
+
+</body>
+
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Progress - Titan's Fitness</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="user.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <div>
+            <h2>TITAN'S FITNESS</h2>
+            <a href="user-dashboard.html">My Dashboard</a>
+            <a href="my-profile.html">My Profile</a>
+            <a href="my-schedule.html">My Schedule</a>
+            <a href="my-progress.html" style="background-color: #e6ee72; color: #172844;">My Progress</a>
+            <a href="my-membership.html">Membership</a>
+        </div>
+        <a href="login.html" class="logout">Logout</a>
+    </aside>
+
+    <main class="content">
+        <h1>My Progress</h1>
+        <p>Track how far you have come since you joined.</p>
+
+        <div class="card-container">
+            <div class="card"><h3>Current Weight</h3><p class="number">62 kg</p></div>
+            <div class="card"><h3>Weight Change</h3><p class="number">-3 kg</p></div>
+            <div class="card"><h3>Total Workouts</h3><p class="number">64</p></div>
+            <div class="card"><h3>Best Streak</h3><p class="number">9 days</p></div>
+        </div>
+
+        <div class="panel" style="margin-top:20px;">
+            <h3>Goals</h3>
+            <div class="progress-label"><span>Workout plan completed</span><span>80%</span></div>
+            <div class="progress-track"><div class="progress-fill workout"></div></div>
+            <div class="progress-label"><span>Attendance goal</span><span>85%</span></div>
+            <div class="progress-track"><div class="progress-fill attendance"></div></div>
+            <div class="progress-label"><span>Fitness goal</span><span>70%</span></div>
+            <div class="progress-track"><div class="progress-fill fitness"></div></div>
+        </div>
+
+        <h2 class="section-header">Body Measurements</h2>
+        <table>
+            <thead><tr><th>Date</th><th>Weight</th><th>BMI</th><th>Body Fat</th></tr></thead>
+            <tbody>
+                <tr><td>1 Nov 2026</td><td>62 kg</td><td>22.1</td><td>24%</td></tr>
+                <tr><td>1 Oct 2026</td><td>63 kg</td><td>22.4</td><td>25%</td></tr>
+                <tr><td>1 Sep 2026</td><td>64 kg</td><td>22.8</td><td>26%</td></tr>
+                <tr><td>1 Aug 2026</td><td>65 kg</td><td>23.1</td><td>27%</td></tr>
+            </tbody>
+        </table>
+
+        <h2 class="section-header">Workout History</h2>
+        <table>
+            <thead><tr><th>Date</th><th>Workout</th><th>Duration</th><th>Trainer</th></tr></thead>
+            <tbody>
+                <tr><td>11 Nov</td><td>Upper Body Strength</td><td>55 min</td><td>Coach Arjun</td></tr>
+                <tr><td>10 Nov</td><td>HIIT Cardio</td><td>40 min</td><td>Coach Neha</td></tr>
+                <tr><td>8 Nov</td><td>Leg Day</td><td>60 min</td><td>Coach Arjun</td></tr>
+                <tr><td>6 Nov</td><td>Yoga and Mobility</td><td>45 min</td><td>Coach Simran</td></tr>
+            </tbody>
+        </table>
+        <footer>&copy; 2026 Titan's Fitness Center</footer>
+    </main>
+
+</body>
+</html>
