@@ -1,5 +1,14 @@
 
 
+
+
+/* ===== Titan's Fitness - "Deep Sea" Dark Theme =====
+   Palette:  Ink Black #0D1321   Deep Space Blue #1D2D44   Blue Slate #3E5C76
+             Dusty Denim #748CAB   Eggshell #F0EBD8
+   Two soft tints are added for borders and small text:
+             Border blue #2b405c   Muted text #a3b3c9
+*/
+
 * {
     box-sizing: border-box;
 }
@@ -11,9 +20,10 @@ body {
     background-color: #0D1321;
     color: #F0EBD8;
     color-scheme: dark;
-   
+    /* makes date pickers and scrollbars dark too */
+}
 
-
+/* Serif headings give a classy look */
 h1,
 h2,
 h3 {
@@ -33,7 +43,7 @@ h1 {
     padding-left: 12px;
 }
 
-
+/* ===== Header ===== */
 header {
     background-color: #0D1321;
     color: #F0EBD8;
@@ -45,7 +55,7 @@ header h2 {
     margin: 0;
 }
 
-
+/* ===== Sidebar ===== */
 .sidebar {
     background-color: #0D1321;
     width: 230px;
@@ -80,7 +90,8 @@ header h2 {
     border-left: 4px solid #748CAB;
 }
 
-
+/* Current page link. "a[style]" also catches links that have an inline style in the HTML,
+   and !important lets this rule win over that inline style. */
 .sidebar a.active,
 .sidebar a[style] {
     background-color: #748CAB !important;
@@ -93,7 +104,7 @@ header h2 {
     border-left: 4px solid #d9776f;
 }
 
-
+/* ===== Main content ===== */
 .content {
     padding: 30px;
     overflow: hidden;
@@ -107,7 +118,7 @@ header h2 {
     margin: 20px 0;
 }
 
-
+/* Corner design: light blue corner on the top-left, slate shadow on the bottom-right */
 .card,
 .panel,
 .login-box {
@@ -163,7 +174,7 @@ header h2 {
     color: #a3b3c9;
 }
 
-
+/* ===== Tables ===== */
 table {
     width: 100%;
     border-collapse: collapse;
@@ -189,7 +200,7 @@ tr:hover td {
     background-color: #25384f;
 }
 
-
+/* ===== Status badges ===== */
 .badge {
     display: inline-block;
     padding: 4px 10px;
@@ -212,7 +223,7 @@ tr:hover td {
     color: #e39a9f;
 }
 
-
+/* ===== Forms and buttons ===== */
 input,
 select,
 textarea {
@@ -291,7 +302,7 @@ button.danger:hover {
     background-color: #c2545f;
 }
 
-
+/* ===== Login page ===== */
 .login-page {
     min-height: 100vh;
     display: flex;
@@ -310,7 +321,7 @@ button.danger:hover {
     font-size: 26px;
 }
 
-
+/* ===== Progress bars ===== */
 .progress-label {
     display: flex;
     justify-content: space-between;
@@ -346,14 +357,14 @@ button.danger:hover {
     width: 70%;
 }
 
-
+/* ===== Footer ===== */
 footer {
     text-align: center;
     padding: 20px;
     color: #748CAB;
 }
 
-
+/* ===== Mobile screens ===== */
 @media (max-width: 600px) {
     .sidebar {
         float: none;

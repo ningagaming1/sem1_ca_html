@@ -1,117 +1,40 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Titan's Fitness Center</title>
 
-    <style>
-        body {
-            font-family: Arial;
-            margin: 0;
-            background-color: #f4f4f4;
-        }
-
-        header {
-            background-color: #709405;
-            color: white;
-            padding: 15px;
-            text-align: center;
-        }
-
-        header h2 {
-            color: rgb(88, 7, 88);
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 10px;
-        }
-
-        section {
-            padding: 30px;
-            text-align: center;
-        }
-
-        .container {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 20px;
-        }
-
-        .card {
-            background-color: white;
-            padding: 20px;
-            width: 220px;
-            border-radius: 8px;
-        }
-
-        .card h3 {
-            color: #4e0b55;
-        }
-
-        .button {
-            background-color: rgb(184, 223, 77);
-            color: white;
-            padding: 10px 20px;
-            text-decoration: none;
-        }
-
-        img, video {
-            max-width: 100%;
-        }
-
-        footer {
-            background-color: #b1d02a;
-            color: white;
-            text-align: center;
-            padding: 15px;
-        }
-        nav a:hover {
-    color: rgb(81, 13, 99);
-}
-
-
-.card:hover {
-    background-color: #e0e046;
-}
-
-
-.button:hover {
-    background-color: #cde458;
-    color: white;
-}
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <header>
         <h2>TITAN'S FITNESS CENTER</h2>
-        <nav>
-            <a href="home.html">Home</a>
-            <a href="login.html">Login</a>
-            <a href="dashboard.html">Dashboard</a>
-            <a href="members.html">Members</a>
-            <a href="schedules.html">Schedules</a>
-            <a href="progress.html">Progress</a>
-        </nav>
     </header>
 
-    <section>
+    <div class="sidebar">
+        <h2>MENU</h2>
+        <a href="home.html" class="active">Home</a>
+        <a href="login.html">Login</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="members.html">Members</a>
+        <a href="schedules.html">Schedules</a>
+        <a href="progress.html">Progress</a>
+    </div>
+
+    <div class="content">
+
         <h1>Welcome to Titan's Fitness Center</h1>
         <p>Train harder, stay fit and achieve your fitness goals.</p>
-        <a href="login.html" class="button">Get Started</a>
-    </section>
+        <button onclick="location.href='login.html'">Get Started</button>
 
-    <section>
-        <h2>About Us</h2>
+        <h2 class="section-header">About Us</h2>
         <p>We provide quality gym equipment, workout plans and professional fitness guidance.</p>
-    </section>
 
-    <section>
-        <h2>Our Facilities</h2>
-        <div class="container">
+        <h2 class="section-header">Our Facilities</h2>
+        <div class="card-container">
             <div class="card">
                 <h3>Strength Training</h3>
                 <p>Build strength with modern gym equipment.</p>
@@ -127,61 +50,62 @@
                 <p>Get guidance from experienced trainers.</p>
             </div>
         </div>
-    </section>
 
-    <section>
-        <h2>Membership Plans</h2>
-        <div class="container">
+        <h2 class="section-header">Membership Plans</h2>
+        <div class="card-container">
             <div class="card">
                 <h3>Monthly Plan</h3>
-                <p>₹1,500</p>
-                <p>Gym Access</p>
+                <p class="number">₹1,500</p>
+                <p class="hint">Gym Access</p>
             </div>
 
             <div class="card">
                 <h3>Quarterly Plan</h3>
-                <p>₹4,000</p>
-                <p>Workout Plan</p>
+                <p class="number">₹4,000</p>
+                <p class="hint">Workout Plan</p>
             </div>
 
             <div class="card">
                 <h3>Annual Plan</h3>
-                <p>₹12,000</p>
-                <p>Full Gym Access</p>
+                <p class="number">₹12,000</p>
+                <p class="hint">Full Gym Access</p>
             </div>
         </div>
-    </section>
 
-    <section>
-        <h2>Our Trainers</h2>
-        <div class="container">
+        <h2 class="section-header">Our Trainers</h2>
+        <div class="card-container">
             <div class="card">
-                <img src="trainer.jpg" alt="Fitness trainer">
+                <img src="trainer.jpg" alt="Fitness trainer" width="100%">
                 <h3>Strength Trainer</h3>
-                <p>Strength and muscle development</p>
+                <p class="hint">Strength and muscle development</p>
             </div>
 
             <div class="card">
-                <img src="trainer2.jpg" alt="Fitness trainer">
+                <img src="trainer2.jpg" alt="Fitness trainer" width="100%">
                 <h3>Fitness Coach</h3>
-                <p>Fitness and conditioning</p>
+                <p class="hint">Fitness and conditioning</p>
             </div>
         </div>
-    </section>
 
-    <section>
-        <h2>Explore Our Fitness Center</h2>
-        <video width="500" controls>
-            <source src="gym-tour.mp4" type="video/mp4">
-        </video>
-    </section>
+        <h2 class="section-header">Explore Our Fitness Center</h2>
+        <div class="panel-row">
+            <div class="panel">
+                <video width="100%" controls>
+                    <source src="gym-tour.mp4" type="video/mp4">
+                </video>
+            </div>
+        </div>
 
-    <section>
-        <h2>Contact Us</h2>
-        <p>Email: titansfitness@example.com</p>
-        <p>Phone: +91 98765 43210</p>
-        <p>Location: Jalandhar, Punjab</p>
-    </section>
+        <h2 class="section-header">Contact Us</h2>
+        <div class="panel-row">
+            <div class="panel">
+                <div class="profile-line"><span>Email</span><span>titansfitness@example.com</span></div>
+                <div class="profile-line"><span>Phone</span><span>+91 98765 43210</span></div>
+                <div class="profile-line"><span>Location</span><span>Jalandhar, Punjab</span></div>
+            </div>
+        </div>
+
+    </div>
 
     <footer>
         <p>© 2026 Titan's Fitness Center. All Rights Reserved.</p>
