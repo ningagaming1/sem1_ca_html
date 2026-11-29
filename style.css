@@ -1,6 +1,4 @@
-
-
-* {
+*{
     box-sizing: border-box;
 }
 
@@ -18,7 +16,7 @@ body {
 h1,
 h2,
 h3 {
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: Georgia, ;
     color: #F0EBD8;
 }
 
@@ -82,14 +80,6 @@ header h2 {
 }
 
 
-.sidebar a.active,
-.sidebar a[style] {
-    background-color: #748CAB !important;
-    color: #0D1321 !important;
-    font-weight: bold;
-    border-left: 4px solid #F0EBD8;
-}
-
 .sidebar a.logout:hover {
     border-left: 4px solid #d9776f;
 }
@@ -137,7 +127,7 @@ header h2 {
 }
 
 .number {
-    font-family: Georgia, serif;
+    font-family: Georgia;
     font-size: 30px;
     font-weight: bold;
     color: #F0EBD8;
@@ -167,7 +157,6 @@ header h2 {
 
 table {
     width: 100%;
-    border-collapse: collapse;
     background-color: #1D2D44;
     margin-top: 20px;
     border-top: 3px solid #748CAB;
