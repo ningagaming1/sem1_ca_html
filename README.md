@@ -14,43 +14,43 @@ Objectives
 
 Features
 
-### 🔐 Login Page
+###  Login Page
 : Email and password input fields.
 : Admin and Staff role selection interface.
 : Basic HTML form validation.
 
-### 📊 Admin Dashboard
+###  Admin Dashboard
 : Total members overview.
 : Active memberships summary.
 : Daily attendance overview.
 : Upcoming workout sessions.
 : Recent member activity table.
 
-### 👥 Member Management
+### Member Management
 : Sample member records.
 : Member registration form.
 : Membership plan selection.
 : Search and status-filter controls in the interface.
 
-### 📅 Schedules and Membership Plans
+### Schedules and Membership Plans
 : Weekly workout timetable.
 : Trainer and session details.
 : Membership plan presentation.
 : Sample schedule creation form.
 
-### 📈 Progress and History
+###  Progress and History
 ; Sample attendance history.
 : Workout records and fitness progress.
 : Member status information.
 : Simple visual progress indicators.
 
-## 🛠️ Technologies Used
+## 🛠️Technologies Used
 
  : HTML5— webpage structure and content.
  : CSS3— styling, layouts, colors, and responsive design.
 
 
-## 📁 Project Structure
+##  Project Structure
 
 
 Titans-Gym-Management/
